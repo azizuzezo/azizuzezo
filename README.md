@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Abdul Aziz Setiawan: I turn everyday problems into useful digital products."></picture>
 
-[![Portfolio](https://img.shields.io/badge/portoaziz.my.id-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portoaziz.my.id) [![Duacincin](https://img.shields.io/badge/duacincin.id-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://duacincin.id) [![Muter](https://img.shields.io/badge/muter.my.id-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muter.my.id) ![Profile views](https://komarev.com/ghpvc/?username=azizuzezo&style=for-the-badge&color=0d1117&label=VISITORS)
+[![Portfolio](https://img.shields.io/badge/aziz.ai.id-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aziz.ai.id) [![Duacincin](https://img.shields.io/badge/duacincin.id-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://duacincin.id) [![Muter](https://img.shields.io/badge/muter.my.id-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muter.my.id) ![Profile views](https://komarev.com/ghpvc/?username=azizuzezo&style=for-the-badge&color=0d1117&label=VISITORS)
 
 **[What I'm building](#what-im-building)** · **[Try it](#try-duacincin-code)** · **[Toolbox](#toolbox)** · **[Latest](#latest-activity)** · **[Stats](#by-the-numbers)**
 
