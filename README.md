@@ -72,10 +72,10 @@ More in the [repo](https://github.com/azizuzezo/duacincin-code).
 <!--ACTIVITY:START-->
 - `13 Dec` 🔨 Pushed to [duacincin-code](https://github.com/azizuzezo/duacincin-code)
 - `30 Nov` 🔨 Pushed to [muter-pg-gopay](https://github.com/azizuzezo/muter-pg-gopay)
-- `28 Nov` 🔨 Pushed to [duacincinWO](https://github.com/azizuzezo/duacincinWO)
 - `25 Nov` 🔨 Pushed to [animated-presence](https://github.com/azizuzezo/animated-presence)
 - `25 Nov` 🚀 Released [v0.2.2](https://github.com/azizuzezo/animated-presence/releases/tag/v0.2.2) of [animated-presence](https://github.com/azizuzezo/animated-presence)
 - `23 Nov` 🔨 Pushed to [tongkrongan.tech](https://github.com/Tongkrongan-Tech/tongkrongan.tech)
+- `24 Nov` 🚀 Released [v0.2.1](https://github.com/azizuzezo/animated-presence/releases/tag/v0.2.1) of [animated-presence](https://github.com/azizuzezo/animated-presence)
 <!--ACTIVITY:END-->
 
 <details>
