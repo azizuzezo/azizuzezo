@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="Muter: My playground for AI tools, tutorials, and experiments.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5c7a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="run" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5c7a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient></defs>
+<style>
+.in{animation:in .8s ease-out both}
+.arrow{animation:nudge 2.4s ease-in-out infinite}
+.glow{animation:glow 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
+@keyframes glow{0%,100%{opacity:.25;transform:scale(1)}50%{opacity:.45;transform:scale(1.12)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="598" height="228" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="1" y="1" width="598" height="228" rx="18" fill="none" stroke="url(#run)" stroke-width="3" pathLength="1000" stroke-dasharray="140 860" stroke-linecap="round">
+<animate attributeName="stroke-dashoffset" from="1000" to="0" dur="5s" repeatCount="indefinite"/></rect>
+<g class="in">
+<g transform="translate(60 62)"><circle class="glow" r="31" fill="#ff5c7a"/><rect x="-26" y="-26" width="52" height="52" rx="14" fill="url(#g)"/><g><path d="M8,-8 A11,11 0 1,0 11,3" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3,-10 L9,-8 L8,-2" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/></g></g>
+<text x="104" y="58" font-size="26" font-weight="700" fill="#f0f6fc" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">Muter</text>
+<text x="104" y="84" font-size="15" fill="#8b949e" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">Playground</text>
+<g class="arrow"><path d="M548,48 L566,30 M554,30 H566 V42" fill="none" stroke="#8b949e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="32" y="124" font-size="17" fill="#c9d1d9" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">My playground for AI tools, tutorials, and experiments.</text>
+<rect x="32" y="178" width="39" height="28" rx="14" fill="#21262d" stroke="#30363d"/><text x="44" y="197" font-size="14" fill="#8b949e" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">AI</text><rect x="79.2" y="178" width="92" height="28" rx="14" fill="#21262d" stroke="#30363d"/><text x="91.2" y="197" font-size="14" fill="#8b949e" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">Tutorials</text>
+</g>
+</svg>
