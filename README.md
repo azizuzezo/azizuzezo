@@ -70,11 +70,10 @@ More in the [repo](https://github.com/azizuzezo/duacincin-code).
 <sub>Refreshed every day by a GitHub Action.</sub>
 
 <!--ACTIVITY:START-->
-- `24 Dec` 🔨 Pushed to [waw](https://github.com/azizuzezo/waw)
+- `25 Dec` 🔨 Pushed to [waw](https://github.com/azizuzezo/waw)
 - `14 Dec` 🔨 Pushed to [duacincin-code](https://github.com/azizuzezo/duacincin-code)
 - `30 Nov` 🔨 Pushed to [muter-pg-gopay](https://github.com/azizuzezo/muter-pg-gopay)
 - `25 Nov` 🔨 Pushed to [animated-presence](https://github.com/azizuzezo/animated-presence)
-- `25 Nov` 🚀 Released [v0.2.2](https://github.com/azizuzezo/animated-presence/releases/tag/v0.2.2) of [animated-presence](https://github.com/azizuzezo/animated-presence)
 <!--ACTIVITY:END-->
 
 <details>
