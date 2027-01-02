@@ -73,7 +73,6 @@ More in the [repo](https://github.com/azizuzezo/duacincin-code).
 - `29 Dec` 🔨 Pushed to [waw](https://github.com/azizuzezo/waw)
 - `27 Dec` 🔨 Pushed to [portoaziz](https://github.com/azizuzezo/portoaziz)
 - `14 Dec` 🔨 Pushed to [duacincin-code](https://github.com/azizuzezo/duacincin-code)
-- `30 Nov` 🔨 Pushed to [muter-pg-gopay](https://github.com/azizuzezo/muter-pg-gopay)
 <!--ACTIVITY:END-->
 
 <details>
